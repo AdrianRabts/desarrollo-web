@@ -1,0 +1,5 @@
+- [ ] Stripe / PayPal SDK real
+- [ ] Panel de admin para gestionar productos
+- [ ] Paginación o scroll infinito
+- [ ] Tests con Vitest + Testing Library
+- [ ] Deploy: Vercel (frontend) + Railway (backend)
